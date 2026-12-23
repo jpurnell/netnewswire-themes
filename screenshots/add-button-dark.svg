@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="40" viewBox="0 0 196 40" role="img" aria-label="Add to NetNewsWire">
+  <rect x="0.5" y="0.5" width="195" height="39" rx="9" fill="#58A6FF" stroke="#79B8FF"/>
+  <g fill="none" stroke="#0D1117" stroke-width="2" stroke-linecap="round"><path d="M22 13v14M15 20h14"/></g>
+  <text x="40" y="25.5" fill="#0D1117" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Add to NetNewsWire</text>
+</svg>
