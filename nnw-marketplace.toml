@@ -1,0 +1,19 @@
+[[theme]]
+id = "com.jpEnterprises.swiss"
+description = "Swiss-style reading: the system sans, a heavy ink rule above the headline, hairlines between header, body and footer, and a measured column. Light and dark."
+screenshot = "screenshots/swiss.png"
+
+[[theme]]
+id = "com.jpEnterprises.pink-sheet"
+description = "Salmon paper, a display serif for headlines and a clean sans for text, blue links and a warm dark mode. Uses Financier Display and Metric where installed, New York and the system sans otherwise."
+screenshot = "screenshots/pink-sheet.png"
+
+[[theme]]
+id = "com.jpEnterprises.dismal-scientist"
+description = "A serif for headlines and text, a red rule above the title, a two-line drop cap, and a condensed sans for bylines and captions. Light and dark."
+screenshot = "screenshots/dismal-scientist.png"
+
+[[theme]]
+id = "com.jpEnterprises.legacy-accessible"
+description = "A plain, light-only theme built around a colour-blind-aware palette, with the system sans and high-contrast text."
+screenshot = "screenshots/legacy-accessible.png"
